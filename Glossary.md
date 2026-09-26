@@ -26,4 +26,4 @@
 | **Eradication** | Removing the root cause, attacker access, or malicious code |
 | **Recovery** | Restoring systems and data to normal operation after an incident |
 
-Back to [Home](/README)
+Back to [Home](README)
