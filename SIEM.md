@@ -182,4 +182,4 @@ Useful trends include:
 | Tuning effort | Rules and anomaly models need continuous improvement |
 | Data quality | Bad or missing logs reduce detection quality |
 
-Next: [XDR](/XDR)
+Next: [XDR](XDR)
