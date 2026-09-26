@@ -187,4 +187,4 @@ XDR is not simply “SIEM replacement.” They can complement each other.
 
 See: [SIEM vs XDR](/SIEM-vs-XDR)
 
-Next: [Threat Hunting](/Threat-Hunting)
+Next: [Threat Hunting](Threat-Hunting)
