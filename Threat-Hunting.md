@@ -141,4 +141,4 @@ Good threat hunting can:
 - validate the value of prevention controls
 - give the SOC better instincts
 
-Next: [Response](/Response)
+Next: [Response](Response)
