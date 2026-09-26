@@ -101,4 +101,4 @@ Response says:
 
 This Wiki focuses on detection. The [Response](/Response) page is the placeholder for the next topic.
 
-Next: [SOC](/SOC)
+Next: [SOC](SOC)
