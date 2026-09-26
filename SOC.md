@@ -73,4 +73,4 @@ The SOC uses tools such as:
 - [XDR](/XDR) for endpoint-focused detection and response
 - [Threat hunting](/Threat-Hunting) processes to find hidden issues
 
-Next: [SIEM](/SIEM)
+Next: [SIEM](SIEM)
