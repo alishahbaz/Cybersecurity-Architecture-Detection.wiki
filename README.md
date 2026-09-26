@@ -101,14 +101,14 @@ This Wiki starts the **detection** side:
 
 | Page | What you will learn |
 |---|---|
-| [Detection Overview](/Detection-Overview) | The detection process: monitor, analyze, report, hunt |
-| [SOC](/SOC) | What a Security Operations Center does |
-| [SIEM](/SIEM) | How SIEM collects and analyzes security data |
-| [XDR](/XDR) | How XDR extends detection and response, including federated search |
-| [SIEM vs XDR](/SIEM-vs-XDR) | How SIEM and XDR compare and why they work together |
-| [Threat Hunting](/Threat-Hunting) | Why proactive hunting matters and how it works |
-| [Response](/Response) | Placeholder for the next topic: response |
-| [Glossary](/Glossary) | Key terms in plain language |
+| [Detection Overview](Detection-Overview) | The detection process: monitor, analyze, report, hunt |
+| [SOC](SOC) | What a Security Operations Center does |
+| [SIEM](SIEM) | How SIEM collects and analyzes security data |
+| [XDR](XDR) | How XDR extends detection and response, including federated search |
+| [SIEM vs XDR](SIEM-vs-XDR) | How SIEM and XDR compare and why they work together |
+| [Threat Hunting](Threat-Hunting) | Why proactive hunting matters and how it works |
+| [Response](Response) | Placeholder for the next topic: response |
+| [Glossary](Glossary) | Key terms in plain language |
 
 ---
 
